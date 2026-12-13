@@ -76,6 +76,10 @@
   figure{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
   figure img{width:100%;display:block;aspect-ratio:824/1830;object-fit:cover;object-position:top}
   figcaption{padding:10px 12px;font-size:.88rem;font-weight:700;text-align:center}
+  .win-shots-title{font-size:1.15rem;margin:26px 0 4px}
+  .win-shots-title span{color:var(--gold)}
+  .win-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:14px 0 22px}
+  .win-shots figure img{aspect-ratio:1280/880}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:20px}
   .card .ico{font-size:1.7rem;color:var(--gold);line-height:1}
@@ -109,6 +113,8 @@
     .grid{grid-template-columns:1fr 1fr}
     .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -18px;padding-left:18px;padding-right:18px}
     .shots figure{flex:0 0 62%;scroll-snap-align:start}
+    .win-shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:14px -18px 22px;padding-left:18px;padding-right:18px}
+    .win-shots figure{flex:0 0 86%;scroll-snap-align:start}
   }
   @media (max-width:520px){
     .grid{grid-template-columns:1fr}
@@ -298,6 +304,24 @@
          data-si="Windows වලත් අනිවාර්ය යාවත්කාලීන ක්‍රියා කරයි: නව අනුවාදයක් අවශ්‍ය වූ විට, ඇප් එක එකම “Update now” බොත්තමක් පෙන්වයි."></p>
     </div>
 
+    <h3 class="win-shots-title"><span data-en="Windows app" data-si="Windows ඇප්"></span> <span data-en="preview" data-si="පෙරදසුන"></span></h3>
+    <p class="sub" data-en="Real screens from Udan Chess on Windows — a bigger board, with moves and chat beside it."
+       data-si="Windows හි Udan Chess එකේ සැබෑ තිර — විශාල පුවරුවක්, ගමන් සහ chat එක ඒ අසලම."></p>
+    <div class="win-shots">
+      <figure>
+        <img src="images/windows-home.png" alt="Udan Chess on Windows: home screen with live Bot vs Bot matches" loading="lazy">
+        <figcaption data-en="Home + Live Bot vs Bot" data-si="Home + සජීවී Bot vs Bot"></figcaption>
+      </figure>
+      <figure>
+        <img src="images/windows-game.png" alt="Udan Chess on Windows: game board against the computer, with moves and chat panels" loading="lazy">
+        <figcaption data-en="Game board vs computer" data-si="පරිගණකය සමඟ තරග පුවරුව"></figcaption>
+      </figure>
+      <figure>
+        <img src="images/windows-openings.png" alt="Udan Chess on Windows: openings training list" loading="lazy">
+        <figcaption data-en="Openings training" data-si="ආරම්භක පුහුණුව"></figcaption>
+      </figure>
+    </div>
+
     <ol class="steps">
       <li>
         <b data-en="Click “Download for Windows” above" data-si="ඉහත “Windows සඳහා බාගත කරන්න” ඔබන්න"></b>
@@ -358,7 +382,7 @@
       </tr>
       <tr>
         <th>Android SHA-256</th>
-        <td><code style="word-break:break-all">f248ea71a85f82f797ebb5c5adc60384d9ae11e9019999ae02388d71b043a796</code> <span data-en="(verify the downloaded file matches this checksum)"
+        <td><code style="word-break:break-all">3a52a2a0e1e51e7a426911725569c3de8719a5c3ad9ae8a406940457003410ce</code> <span data-en="(verify the downloaded file matches this checksum)"
                   data-si="(බාගත කළ ගොනුව මෙම checksum එකට ගැලපෙන බව තහවුරු කරන්න)"></span></td>
       </tr>
       <tr>
