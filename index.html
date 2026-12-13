@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Udan Chess — Download for Android</title>
-<meta name="description" content="Download Udan Chess for Android: online multiplayer, Stockfish engine, openings training, live Bot vs Bot matches and Top 100 GM bots. English and Sinhala.">
+<title>Udan Chess — Download for Android &amp; Windows</title>
+<meta name="description" content="Download Udan Chess for Android and Windows: online multiplayer, Stockfish engine, openings training, live Bot vs Bot matches and Top 100 GM bots. English and Sinhala.">
 <link rel="icon" href="udan-chess-logo.png">
-<!-- Open Graph (fill in the final page URL before publishing) -->
-<meta property="og:title" content="Udan Chess — Download for Android">
+<meta property="og:title" content="Udan Chess — Download for Android &amp; Windows">
 <meta property="og:description" content="Play, learn and grow. Online chess, Stockfish, openings training and live GM bot matches — English + Sinhala.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://achinthabro.github.io/udan-chess-download/">
@@ -51,11 +50,19 @@
   .badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 6px}
   .badge{border:1px solid var(--line);background:rgba(11,53,36,.7);border-radius:999px;padding:5px 14px;font-size:.88rem;font-weight:600}
   .badge b{color:var(--gold2)}
-  .install{display:inline-block;margin:20px 0 8px;background:linear-gradient(180deg,var(--gold2),var(--gold));
-    color:#231a02;font-weight:900;font-size:1.25rem;text-decoration:none;padding:17px 52px;border-radius:999px;
+  .downloads{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:20px 0 8px}
+  .install{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));
+    color:#231a02;font-weight:900;font-size:1.25rem;text-decoration:none;padding:17px 42px;border-radius:999px;
     box-shadow:0 12px 30px rgba(232,185,62,.35);transition:transform .15s ease}
   .install:hover{transform:translateY(-2px)}
   .install small{display:block;font-size:.8rem;font-weight:700;opacity:.75}
+  .install.windows{background:rgba(11,53,36,.85);color:var(--gold2);border:2px solid var(--gold);
+    box-shadow:0 12px 30px rgba(0,0,0,.35)}
+  .install.windows small{opacity:.85}
+  .windows-card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:var(--radius);padding:22px;text-align:center;margin-bottom:16px}
+  .windows-card .install{margin-top:6px}
+  .windows-specs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px}
   .hero-note{color:var(--muted);font-size:.92rem;max-width:560px;margin:6px auto 0}
   .alert{max-width:720px;margin:26px auto 0;background:rgba(232,185,62,.1);border:1px solid var(--gold);
     border-radius:var(--radius);padding:14px 18px;text-align:left}
@@ -135,20 +142,24 @@
 
     <div class="badges">
       <span class="badge"><span data-en="Version" data-si="අනුවාදය"></span> <b>1.16.0</b></span>
-      <span class="badge"><span data-en="Size" data-si="ප්‍රමාණය"></span> <b>112 MB</b></span>
-      <span class="badge">Android <b>5.1+</b></span>
+      <span class="badge">Android <b>5.1+</b> · 112 MB</span>
+      <span class="badge">Windows <b>10/11</b> · 150 MB</span>
       <span class="badge"><b>EN + සිංහල</b></span>
     </div>
 
-    <!-- PLACEHOLDER LINK: point this at the GitHub Release asset URL when publishing
-         (see README.md). Keep the file name Udan-Chess-1.16.0.apk. -->
-    <a class="install" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-1.16.0.apk" download>
-      <span data-en="⬇ Install now — free" data-si="⬇ දැන්ම ස්ථාපනය කරන්න — නොමිලේ"></span>
-      <small>Udan-Chess-1.16.0.apk</small>
-    </a>
+    <div class="downloads">
+      <a class="install" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-1.16.0.apk" download>
+        <span data-en="⬇ Install now — Android" data-si="⬇ දැන්ම ස්ථාපනය කරන්න — Android"></span>
+        <small>Udan-Chess-1.16.0.apk · 112 MB</small>
+      </a>
+      <a class="install windows" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-Setup-1.16.0.exe" download>
+        <span data-en="⬇ Download for Windows" data-si="⬇ Windows සඳහා බාගත කරන්න"></span>
+        <small>Udan-Chess-Setup-1.16.0.exe · 150 MB</small>
+      </a>
+    </div>
     <p class="hero-note"
-       data-en="Direct Android download (APK) from this official page. No Play Store needed — install steps are below."
-       data-si="මෙම නිල පිටුවෙන් කෙලින්ම Android බාගත කිරීම (APK). Play Store අවශ්‍ය නැහැ — ස්ථාපන පියවර පහත ඇත."></p>
+       data-en="Official downloads for Android phones and Windows computers. No Play Store needed — install steps for both are below."
+       data-si="Android දුරකථන සහ Windows පරිගණක සඳහා නිල බාගත කිරීම්. Play Store අවශ්‍ය නැහැ — දෙකටම ස්ථාපන පියවර පහත ඇත."></p>
 
     <div class="alert">
       <b data-en="⚠ Compulsory update:" data-si="⚠ අනිවාර්ය යාවත්කාලීනය:"></b>
@@ -266,6 +277,58 @@
     </div>
   </section>
 
+  <!-- ================= WINDOWS ================= -->
+  <section id="windows">
+    <h2><span data-en="Udan Chess for" data-si="Udan Chess"></span> <span>Windows</span></h2>
+    <p class="sub" data-en="The same Udan Chess on your computer — same account, rating, Premium and progress as on your phone."
+       data-si="ඔබේ පරිගණකයේත් එම Udan Chess එකම — දුරකථනයේ වගේම එකම ගිණුම, rating එක, Premium සහ ප්‍රගතිය."></p>
+
+    <div class="windows-card">
+      <div class="windows-specs">
+        <span class="badge"><span data-en="Version" data-si="අනුවාදය"></span> <b>1.16.0</b></span>
+        <span class="badge"><span data-en="Size" data-si="ප්‍රමාණය"></span> <b>~150 MB</b></span>
+        <span class="badge">Windows <b>10 / 11</b> · 64-bit</span>
+      </div>
+      <a class="install windows" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-Setup-1.16.0.exe" download>
+        <span data-en="⬇ Download for Windows — free" data-si="⬇ Windows සඳහා බාගත කරන්න — නොමිලේ"></span>
+        <small>Udan-Chess-Setup-1.16.0.exe</small>
+      </a>
+      <p class="hero-note"
+         data-en="Compulsory updates work on Windows too: when a new version is required, the app shows a single “Update now” button."
+         data-si="Windows වලත් අනිවාර්ය යාවත්කාලීන ක්‍රියා කරයි: නව අනුවාදයක් අවශ්‍ය වූ විට, ඇප් එක එකම “Update now” බොත්තමක් පෙන්වයි."></p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <b data-en="Click “Download for Windows” above" data-si="ඉහත “Windows සඳහා බාගත කරන්න” ඔබන්න"></b>
+        <p data-en="The file Udan-Chess-Setup-1.16.0.exe (about 150 MB) downloads to your computer."
+           data-si="Udan-Chess-Setup-1.16.0.exe ගොනුව (150 MB පමණ) ඔබේ පරිගණකයට බාගත වේ."></p>
+      </li>
+      <li>
+        <b data-en="Open the downloaded Setup file" data-si="බාගත කළ Setup ගොනුව අරින්න"></b>
+        <p data-en="Double-click it in your Downloads folder and follow the installer. Windows may ask for permission — click “Yes”."
+           data-si="Downloads ෆෝල්ඩරයේ එය දෙවරක් ඔබා installer එක අනුගමනය කරන්න. Windows අවසර ඇසුවොත් “Yes” ඔබන්න."></p>
+      </li>
+      <li>
+        <b data-en="If SmartScreen appears: “More info” → “Run anyway”" data-si="SmartScreen ආවොත්: “More info” → “Run anyway”"></b>
+        <p data-en="Windows may show a blue “Windows protected your PC” screen because this installer is not code-signed yet. Click “More info”, then “Run anyway” — only for the file you downloaded from this official page."
+           data-si="මෙම installer එක තවම code-signed නැති නිසා, Windows නිල් “Windows protected your PC” තිරයක් පෙන්වන්න පුළුවන්. “More info” ඔබා, ඉන්පසු “Run anyway” ඔබන්න — මෙම නිල පිටුවෙන් බාගත කළ ගොනුවට පමණයි."></p>
+      </li>
+      <li>
+        <b data-en="Open Udan Chess and sign in" data-si="Udan Chess ඇර sign in වෙන්න"></b>
+        <p data-en="Sign in with the same account as your phone (guest mode is closed). Your rating, Premium and progress are already there."
+           data-si="දුරකථනයේ එකම ගිණුමෙන් sign in වෙන්න (guest mode එක වසා ඇත). ඔබේ rating එක, Premium සහ ප්‍රගතිය දැනටමත් එහි ඇත."></p>
+      </li>
+    </ol>
+
+    <div class="honest">
+      <h3 data-en="🛡 About the SmartScreen warning — honestly"
+          data-si="🛡 SmartScreen අනතුරු ඇඟවීම ගැන — ඇත්තටම"></h3>
+      <p data-en="The Windows installer is not code-signed yet, so SmartScreen may warn that it is from an unknown publisher. That prompt appears for unsigned installers — it does not mean this app is harmful. Only run the Setup file downloaded from this official page, and check the version details and SHA-256 below if you want to verify the file. Never run a “Udan Chess” EXE sent by a stranger or from another website."
+         data-si="Windows installer එක තවම code-signed නැති නිසා, එය unknown publisher කෙනෙකුගෙන් බවට SmartScreen අනතුරු අඟවන්න පුළුවන්. අත්සන් නොකළ installers වලට එම දැනුම්දීම එනවා — එයින් අදහස් වන්නේ මෙම ඇප් එක හානිකර බව නොවේ. මෙම නිල පිටුවෙන් බාගත කළ Setup ගොනුව පමණක් run කරන්න, ගොනුව තහවුරු කිරීමට අවශ්‍ය නම් පහත අනුවාද විස්තර සහ SHA-256 පරීක්ෂා කරන්න. ආගන්තුකයෙකු එවූ හෝ වෙනත් වෙබ් අඩවියක “Udan Chess” EXE එකක් කිසිවිටෙක run කරන්න එපා."></p>
+    </div>
+  </section>
+
   <!-- ================= VERSION INFO ================= -->
   <section>
     <h2><span data-en="Version" data-si="අනුවාද"></span> <span data-en="details" data-si="විස්තර"></span></h2>
@@ -277,12 +340,11 @@
         <td>1.16.0 (<span data-en="version code" data-si="version code"></span> 28)</td>
       </tr>
       <tr>
-        <th data-en="File" data-si="ගොනුව"></th>
+        <th data-en="Android file" data-si="Android ගොනුව"></th>
         <td><code>Udan-Chess-1.16.0.apk</code></td>
       </tr>
       <tr>
-        <th data-en="Download size" data-si="බාගත කිරීමේ ප්‍රමාණය"></th>
-        <!-- PLACEHOLDER: fill in the final APK size before publishing -->
+        <th data-en="Android download size" data-si="Android බාගත කිරීමේ ප්‍රමාණය"></th>
         <td>117,621,019 bytes (112 MB)</td>
       </tr>
       <tr>
@@ -295,10 +357,27 @@
         <td><code>com.udanchess.app</code></td>
       </tr>
       <tr>
-        <th>SHA-256</th>
-        <!-- SHA-256 of Udan-Chess-1.16.0.apk -->
+        <th>Android SHA-256</th>
         <td><code style="word-break:break-all">f248ea71a85f82f797ebb5c5adc60384d9ae11e9019999ae02388d71b043a796</code> <span data-en="(verify the downloaded file matches this checksum)"
-                  data-si="(අවසාන අත්සන් කළ APK එකේ checksum එක ප්‍රකාශයට පෙර පුරවනු ලැබේ, එවිට ඕනෑම කෙනෙකුට ගොනුව තහවුරු කළ හැක)"></span></td>
+                  data-si="(බාගත කළ ගොනුව මෙම checksum එකට ගැලපෙන බව තහවුරු කරන්න)"></span></td>
+      </tr>
+      <tr>
+        <th data-en="Windows file" data-si="Windows ගොනුව"></th>
+        <td><code>Udan-Chess-Setup-1.16.0.exe</code></td>
+      </tr>
+      <tr>
+        <th data-en="Windows download size" data-si="Windows බාගත කිරීමේ ප්‍රමාණය"></th>
+        <td>156,760,807 bytes (~150 MB)</td>
+      </tr>
+      <tr>
+        <th data-en="Windows requirement" data-si="Windows අවශ්‍යතාව"></th>
+        <td><span data-en="Windows 10 or 11, 64-bit computer."
+                  data-si="Windows 10 හෝ 11, 64-bit පරිගණකයක්."></span></td>
+      </tr>
+      <tr>
+        <th>Windows SHA-256</th>
+        <td><code style="word-break:break-all">bb983dd83402a398c892e239e3e467e291a4a8be6d09aa34b4fb3936a3942e19</code> <span data-en="(verify the downloaded file matches this checksum)"
+                  data-si="(බාගත කළ ගොනුව මෙම checksum එකට ගැලපෙන බව තහවුරු කරන්න)"></span></td>
       </tr>
     </table>
   </section>
@@ -346,17 +425,23 @@
     <details>
       <summary data-en="Does it work on iPhone?"
                data-si="එය iPhone එකේ වැඩ කරයිද?"></summary>
-      <p data-en="Not yet — Udan Chess 1.16.0 is for Android phones only."
-         data-si="තවම නැහැ — Udan Chess 1.16.0 Android දුරකථන සඳහා පමණයි."></p>
+      <p data-en="Not yet — Udan Chess 1.16.0 is for Android phones and Windows computers."
+         data-si="තවම නැහැ — Udan Chess 1.16.0 Android දුරකථන සහ Windows පරිගණක සඳහායි."></p>
     </details>
   </section>
 
   <!-- ================= BOTTOM CTA ================= -->
   <div class="cta">
-    <a class="install" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-1.16.0.apk" download>
-      <span data-en="⬇ Install Udan Chess 1.16.0" data-si="⬇ Udan Chess 1.16.0 ස්ථාපනය කරන්න"></span>
-      <small>Udan-Chess-1.16.0.apk</small>
-    </a>
+    <div class="downloads">
+      <a class="install" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-1.16.0.apk" download>
+        <span data-en="⬇ Install now — Android" data-si="⬇ දැන්ම ස්ථාපනය කරන්න — Android"></span>
+        <small>Udan-Chess-1.16.0.apk · 112 MB</small>
+      </a>
+      <a class="install windows" href="https://github.com/AchinthaBro/udan-chess-download/releases/download/v1.16.0/Udan-Chess-Setup-1.16.0.exe" download>
+        <span data-en="⬇ Download for Windows" data-si="⬇ Windows සඳහා බාගත කරන්න"></span>
+        <small>Udan-Chess-Setup-1.16.0.exe · 150 MB</small>
+      </a>
+    </div>
     <p class="hero-note" data-en="Only download Udan Chess from this official page."
        data-si="Udan Chess බාගත කරන්න මෙම නිල පිටුවෙන් පමණයි."></p>
   </div>
@@ -365,7 +450,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Udan Chess 1.16.0 · Android · EN + සිංහල</p>
+    <p>Udan Chess 1.16.0 · Android + Windows · EN + සිංහල</p>
     <p data-en="Made in Sri Lanka" data-si="ශ්‍රී ලංකාවේ නිර්මාණය කරන ලදී"></p>
   </div>
 </footer>
